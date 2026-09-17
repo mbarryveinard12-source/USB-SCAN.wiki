@@ -1,33 +1,20 @@
- # Technologie et Connectique USB
+# Technologie et Connectique USB
 
-## 1. Code Couleur des Ports USB (Type-A)
-
-| Couleur du Port | Norme USB | Débit Max. | Utilisation Principale |
-| :--- | :--- | :--- | :--- |
-| ⚪ **Blanc** | USB 1.0 / 1.1 | 12 Mbit/s | Matériel ancien, claviers/souris basiques[cite: 1, 2] |
-| ⚫ **Noir** | USB 2.0 | 480 Mbit/s | Imprimantes, clés USB 2.0, périphériques courants[cite: 1, 2] |
-| 🔵 **Bleu** | USB 3.0 / USB 3.2 Gen 1 | 5 Gbit/s | Clés USB 3.0, disques durs externes[cite: 1, 2] |
-| 🩵 **Teal / Turquoise** | USB 3.1 Gen 2 / USB 3.2 Gen 2 | 10 Gbit/s | SSD NVMe externes, cartes d'acquisition[cite: 1, 2] |
-| 🔴 **Rouge** / 🟠 **Orange** | USB 3.1 / 3.2 High-Power | 10 Gbit/s | Port sous tension PC éteint (charge rapide)[cite: 1, 2] |
-| 🟡 **Jaune** | USB 2.0 ou 3.0 Always-On | Débit variable | Recharge permanente d'appareils[cite: 1, 2] |
-
----
-
-## 2. Types de Connecteurs
-
-* **USB Type-A** : Connecteur rectangulaire classique (4 broches en USB 2.0, 9 broches en USB 3.0+)[cite: 1, 2].
-* **USB Type-B** : Connecteur carré biseauté pour imprimantes et scanners[cite: 1, 2].
-* **Micro-USB** : Format plat trapézoïdal pour anciens smartphones et accessoires[cite: 1, 2].
-* **USB Type-C** : Connecteur réversible 24 broches (charge haute puissance, vidéo, débits élevés)[cite: 1, 2].
-
----
-
-## 3. Différence entre USB4 et Thunderbolt (Type-C)
-
-| Caractéristique | USB4 | Thunderbolt 3 / 4 |
-| :--- | :--- | :--- |
-| **Logo gravé** | Logo USB + chiffre **4** ou **40Gbps**[cite: 1, 2] | Logo **Éclair (⚡)** ou éclair avec **3** / **4**[cite: 1, 2] |
-| **Débit garanti** | 20 Gbit/s (jusqu'à 40 Gbit/s)[cite: 1, 2] | 40 Gbit/s garantis[cite: 1, 2] |
-| **Support eGPU** | Optionnel[cite: 1, 2] | Obligatoire (PCIe tunneling)[cite: 1, 2] |
-
----
+| Catégorie | Élément | Norme / Type | Débit max. | Utilisation / Particularité | Logo / Support |
+|---|---|---|---|---|---|
+| **Port USB-A** | ⚪ Blanc | USB 1.0 / 1.1 | 12 Mbit/s | Matériel ancien, claviers/souris basiques | — |
+| **Port USB-A** | ⚫ Noir | USB 2.0 | 480 Mbit/s | Imprimantes, clés USB 2.0, périphériques courants | — |
+| **Port USB-A** | 🔵 Bleu | USB 3.0 / USB 3.2 Gen 1 | 5 Gbit/s | Clés USB 3.0, disques durs externes | — |
+| **Port USB-A** | 🩵 Teal / Turquoise | USB 3.1 Gen 2 / USB 3.2 Gen 2 | 10 Gbit/s | SSD externes, cartes d'acquisition | — |
+| **Port USB-A** | 🔴 Rouge / 🟠 Orange | USB 3.1 / USB 3.2 High-Power | 10 Gbit/s | Port sous tension PC éteint, charge rapide | High-Power |
+| **Port USB-A** | 🟡 Jaune | USB 2.0 ou 3.0 Always-On | Variable | Recharge permanente des appareils | Always-On |
+| **Connecteur** | USB Type-A | Rectangulaire classique | Selon la norme USB | 4 broches en USB 2.0, 9 broches en USB 3.0+ | — |
+| **Connecteur** | USB Type-B | Carré biseauté | Selon la norme USB | Principalement imprimantes et scanners | — |
+| **Connecteur** | Micro-USB | Format plat trapézoïdal | Selon la norme USB | Anciens smartphones et accessoires | — |
+| **Connecteur** | USB Type-C | Connecteur réversible, 24 broches | Jusqu'à 40 Gbit/s* | Charge haute puissance, vidéo, transferts rapides | Réversible |
+| **Technologie** | USB4 | USB-C | Jusqu'à 40 Gbit/s | Transfert de données, vidéo et périphériques | Logo USB + « 4 » ou « 40Gbps » |
+| **Technologie** | Thunderbolt 3 / 4 | USB-C | 40 Gbit/s garantis | Transfert rapide, vidéo, périphériques et eGPU | ⚡ Logo éclair |
+| **Technologie** | USB4 | USB-C | 20 Gbit/s minimum, jusqu'à 40 Gbit/s | Support eGPU optionnel | eGPU : Optionnel |
+| **Technologie** | Thunderbolt 3 / 4 | USB-C | 40 Gbit/s | Support eGPU obligatoire grâce au tunneling PCIe | eGPU : PCIe tunneling |
+  
+> \* Le débit réel d'un port USB Type-C dépend de la norme USB prise en charge par l'appareil.
